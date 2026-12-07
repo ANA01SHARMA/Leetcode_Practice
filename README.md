@@ -333,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ANA01SHARMA/Leetcode_Practice/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/ANA01SHARMA/Leetcode_Practice/tree/master/0022-generate-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/ANA01SHARMA/Leetcode_Practice/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0058-length-of-last-word](https://github.com/ANA01SHARMA/Leetcode_Practice/tree/master/0058-length-of-last-word) |
 | [0093-restore-ip-addresses](https://github.com/ANA01SHARMA/Leetcode_Practice/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/ANA01SHARMA/Leetcode_Practice/tree/master/0097-interleaving-string) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/ANA01SHARMA/Leetcode_Practice/tree/master/0524-longest-word-in-dictionary-through-deleting) |
